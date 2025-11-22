@@ -1,0 +1,3 @@
+This project does not aim to create a specific product. Its main purpose is to coordinate my other interrelated projects in order to form a complete portfolio.
+
+These projects are developed as a hobby. Their purpose is not so much to create the resulting products, but rather to test some ideas that cannot be tested in the main work due to various limitations. It's also a way to have a great time doing something you love. Therefore, some of them may look like an invention of the bicycle (and sometimes not only look like it). If I was in a hurry, I would try to find working analogues and repeat them. But fortunately, I'm not in a hurry.
