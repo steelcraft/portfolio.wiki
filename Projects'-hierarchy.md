@@ -1,7 +1,8 @@
 Here's the hierarchy of my projects:
 
 [alt](./wiki/pictures/projects_dependency_diagram.png)
-https://github.com/steelcraft/portfolio/wiki/Purpose
+
+https://github.com/steelcraft/portfolio/wiki/puctures
 
 ## Вrief description of the projects
 
