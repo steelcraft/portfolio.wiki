@@ -1,6 +1,6 @@
 Here's the hierarchy of my projects:
 
-[alt](./wiki/pictures/projects_dependency_diagram.png)
+[alt](https://github.com/steelcraft/portfolio.wiki/puctures/projects_dependency_diagram.png)
 
 https://github.com/steelcraft/portfolio/wiki/puctures/projects_dependency_diagram.png
 
