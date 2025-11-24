@@ -1,6 +1,6 @@
 Here's the hierarchy of my projects:
 
-![alt](puctures/projects_dependency_diagram.png)
+![alt](projects_dependency_diagram.png)
 
 ## Вrief description of the projects
 
